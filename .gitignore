@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+.env/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# ML artifacts (if any)
+checkpoints/
+saved_models/
